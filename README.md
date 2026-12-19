@@ -1,0 +1,17 @@
+# LuminLauncher
+
+Launcher de Minecraft: Java Edition para Windows y macOS.
+
+**[Descargar la última versión](https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases)**
+
+Es una alpha experimental: puede fallar y **todavía no se puede iniciar sesión ni jugar**. Las notas de cada versión dicen qué incluye y qué falta.
+
+| Equipo | Archivo |
+| --- | --- |
+| Windows 10 y 11 | `setup-x64.exe` |
+| Windows, sin instalar | `portable-x64.zip` |
+| Mac (Intel y chip Apple, macOS 11 o posterior) | `mac.dmg` |
+
+La aplicación no está firmada, así que Windows y macOS avisan la primera vez que se abre. `SHA256SUMS.txt` sirve para comprobar que la descarga está intacta. Descárgala solo desde aquí.
+
+No es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft.
