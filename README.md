@@ -14,4 +14,6 @@ Es una alpha experimental: puede fallar y **todavía no se puede iniciar sesión
 
 La aplicación no está firmada, así que Windows y macOS avisan la primera vez que se abre. `SHA256SUMS.txt` sirve para comprobar que la descarga está intacta. Descárgala solo desde aquí.
 
+Desde la 0.0.2, Lumin se actualiza con un botón. `latest.json` es lo que consulta para saber si hay versión nueva y `mac.app.tar.gz`, lo que descarga en Mac.
+
 No es un producto oficial de Minecraft ni está aprobado por Mojang o Microsoft.
