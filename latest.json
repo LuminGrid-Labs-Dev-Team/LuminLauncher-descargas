@@ -1,21 +1,21 @@
 {
-  "version": "0.0.8",
+  "version": "0.1.0",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.0.8/LuminLauncher-0.0.8-setup-x64.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1hxUWp6aTNXMzBqeUNMUzNueFdTQmh5VnRmWDI5NUVOd09pZTBoOWx0ZlFuaDdqa2tSVS9vRTBRQXhnOHU3QXYrYXdiSHJ4SWlmR09raWhxdkxMOHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc2OTc3CWZpbGU6THVtaW5MYXVuY2hlcl8wLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjgKZkZOZ0hzYXhTSGxkQnBDa043UUJIdjlRMGlIN0ZLRG9FVklHREsxUVliMzlsbmo4N0dnZWhvYTZaRjZkWGJHM3BPNU0rcmdVNkNobi9TNlFBcVh4QWc9PQo="
+      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.1.0/LuminLauncher-0.1.0-setup-x64.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY2F5UWJpTUNYRFkrckdsS0lZc242RDhnNmMwY0h3Njh6U2NXQ2Vhb25TMnNLQnNDclhXODJVYUNoMDVsQTcvMHVvME85My9ncUdFS25JczIzc3JqNGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1ODcxCWZpbGU6THVtaW5MYXVuY2hlcl8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKU092YS9mV1MyZkRuTWVzTGtTbndqVCtheVhTY0ZOMGVBMml1ZW5YTDZEMnNnUkpNZmZMSzRhZk1jaUhkeDMvVjdaa0huanJ1UmZMRjVyRUh5QTM5Q0E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.0.8/LuminLauncher-0.0.8-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1g4MWk3TkJuTTh3bVlVaVFFRkUwaEpWNENVRXJ3MVQ0eC9KVHdUNjVZQk5QTi9IVnpPSlFYdUdiclllQ0c0eS9ZRFZGRzFZMEV4NlhOZEN4WmFCV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc2MTg0CWZpbGU6THVtaW5MYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4wLjgKWU96WHliTEJPOEpGYk1nMnBWMlFLcnlKTlNtZGZpYmd4RWJXRSt3YnNwS29ZN01WdnlxY0dCUlpVdnhWRDZFWVV3WUwreU82VXdRKy9OTG5hUGY5RGc9PQo="
+      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.1.0/LuminLauncher-0.1.0-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1RUTFZhTVV5a1VrRTVtampnQUpKc3BqT3pWWDJVeVJwbTMrNmxFTFJIV1kwQU5QREtEZ3hTQmxoM2ZnVXl4aGY0US9odUJpQ1VXQ2pEc1BTM0dOQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1NjA1CWZpbGU6THVtaW5MYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKYjJyK3V5di9YenJxOHg4VWxsVlZybHJoZFY2YnEwM1MrNlNUazBkWVpGbnZXbFVWU0NuZHJML1VFbFFITEM5NGNWeDV2L010SjNMcWNsWEFLUlFzREE9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.0.8/LuminLauncher-0.0.8-mac.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1g4MWk3TkJuTTh3bVlVaVFFRkUwaEpWNENVRXJ3MVQ0eC9KVHdUNjVZQk5QTi9IVnpPSlFYdUdiclllQ0c0eS9ZRFZGRzFZMEV4NlhOZEN4WmFCV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc2MTg0CWZpbGU6THVtaW5MYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4wLjgKWU96WHliTEJPOEpGYk1nMnBWMlFLcnlKTlNtZGZpYmd4RWJXRSt3YnNwS29ZN01WdnlxY0dCUlpVdnhWRDZFWVV3WUwreU82VXdRKy9OTG5hUGY5RGc9PQo="
+      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.1.0/LuminLauncher-0.1.0-mac.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1RUTFZhTVV5a1VrRTVtampnQUpKc3BqT3pWWDJVeVJwbTMrNmxFTFJIV1kwQU5QREtEZ3hTQmxoM2ZnVXl4aGY0US9odUJpQ1VXQ2pEc1BTM0dOQnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1NjA1CWZpbGU6THVtaW5MYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKYjJyK3V5di9YenJxOHg4VWxsVlZybHJoZFY2YnEwM1MrNlNUazBkWVpGbnZXbFVWU0NuZHJML1VFbFFITEM5NGNWeDV2L010SjNMcWNsWEFLUlFzREE9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.0.8/LuminLauncher-0.0.8-linux-x64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1dsRjIwVXR3dmprN2xWbEt0QklEelJTYVhleGFyYUsvOVltZWFvSVZDdVVYc1UrR0Y3Szk4K1JPRVdaL0VWRUZjWnF4d3FMTjB4bEFiMkoxR0l2L2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc1OTg4CWZpbGU6THVtaW5MYXVuY2hlcl8wLjAuOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMC44CmdOTU96ZWpkU0JSU2Q1V1JGSVc5WEIvdlJ4MTUvajJsZ29uY0Zzb2JCTHNwU2JaM2VlcEEvdjQybzdQMHhCR3ZCS1N4ODNMejdWT2RYbm10MHUvdEJBPT0K"
+      "url": "https://github.com/LuminGrid-Labs-Dev-Team/LuminLauncher-descargas/releases/download/v0.1.0/LuminLauncher-0.1.0-linux-x64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam9RZkRQMVVnY1loekluMk9YTko3MGNYZFd1eERxQlJUQW1vcUdqTlBpbE1oeURTelN1aEdKQ2JGeVZLZllZRnJTS1M0YUtuRzNWRlFXYkhQaTlkRE9mbDR0V0lYdGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1ODM2CWZpbGU6THVtaW5MYXVuY2hlcl8wLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wCmJncENocUlvWmU1Sjc1WFoxWkdwb3VSb2F5MnRKLzRDa2VoczVxSGkwZFJmV3R2cWxQNFFWbW1sSC9uRW9wazgwU050R0EwSys0WWRJQ1RwVTdQOEN3PT0K"
     }
   }
 }
